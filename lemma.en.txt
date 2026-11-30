@@ -5150,7 +5150,6 @@ complementary/841 -> complementaries
 conductor/841 -> conductors
 confession/841 -> confessions
 harness/841 -> harnessed,harnesses,harnessing
-ruine/839 -> ruined,ruining
 athlete/838 -> athletes
 consolidate/838 -> consolidated,consolidating,consolidates
 midfield/838 -> midfields
